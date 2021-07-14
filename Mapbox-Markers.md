@@ -1,0 +1,3 @@
+- Marker and Popup are imported from react-map-gl
+- Map through each location, and give each a marker and a popup with key(ID), latitude, and longitude as attributes
+- Conditional rendering: If no filter is set, show all donations. If there is a filter, show only filtered results. 
