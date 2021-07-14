@@ -1,1 +1,1 @@
-https://www.youtube.com/watch?v=PCYmdHpPLUs
+https://www.simicart.com/blog/pwa-push-notifications/
