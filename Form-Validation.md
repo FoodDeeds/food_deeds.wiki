@@ -4,7 +4,7 @@ https://www.npmjs.com/package/yup
 
 https://www.youtube.com/watch?v=LIkIM5u1mCk
 
-https://www.bezkoder.com/react-form-validation-hooks/
+https://github.com/machadop1407/form-validation-template/blob/main/src/Components/Form.js
 
 npm i react-hook-form
 
