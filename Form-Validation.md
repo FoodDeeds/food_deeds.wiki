@@ -10,9 +10,6 @@ npm i react-hook-form
 
 npm i @hookform/resolvers
 
-New below:
-
 npm i yup
 
-npm i formik
 
