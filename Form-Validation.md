@@ -4,6 +4,8 @@ https://www.npmjs.com/package/yup
 
 https://www.youtube.com/watch?v=LIkIM5u1mCk
 
+https://www.bezkoder.com/react-form-validation-hooks/
+
 npm i react-hook-form
 
 npm i @hookform/resolvers
