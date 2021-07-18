@@ -3,3 +3,7 @@ https://www.npmjs.com/package/@hookform/resolvers
 https://www.npmjs.com/package/yup
 
 https://www.youtube.com/watch?v=LIkIM5u1mCk
+
+npm i react-hook-form
+npm i @hookform/resolvers
+npm i yup
